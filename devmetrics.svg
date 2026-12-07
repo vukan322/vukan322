@@ -74,7 +74,7 @@
     </g>
 
   <text class="stat-label" x="648" y="33" text-anchor="start">
-    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">4</tspan>
+    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">5</tspan>
     <tspan class="stat-label"> contribution streak</tspan>
   </text>
 
@@ -84,25 +84,25 @@
   </text>
 
   <text class="stat-label" x="648" y="77" text-anchor="start">
-    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">52</tspan>
+    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">55</tspan>
     <tspan class="stat-label"> commits this week</tspan>
   </text>
-      <rect x="24" y="192" width="235.0857142857143" height="8" fill="#00ADD8" rx="1" />
-      <rect x="259.0857142857143" y="192" width="235.0857142857143" height="8" fill="#3178c6" rx="1" />
-      <rect x="494.1714285714286" y="192" width="85.48571428571428" height="8" fill="#f1e05a" rx="1" />
-      <rect x="579.6571428571428" y="192" width="85.48571428571428" height="8" fill="#e34c26" rx="1" />
-      <rect x="665.1428571428571" y="192" width="21.37142857142857" height="8" fill="#000080" rx="1" />
-      <rect x="686.5142857142857" y="192" width="21.37142857142857" height="8" fill="#178600" rx="1" />
-      <rect x="707.8857142857144" y="192" width="21.37142857142857" height="8" fill="#b07219" rx="1" />
-      <rect x="729.257142857143" y="192" width="21.37142857142857" height="8" fill="#A97BFF" rx="1" />
-      <rect x="750.6285714285716" y="192" width="21.37142857142857" height="8" fill="#555555" rx="1" />
-      <circle class="lang-dot" cx="40" cy="217" fill="#00ADD8" />
+      <rect x="24" y="192" width="249.3333333333333" height="8" fill="#3178c6" rx="1" />
+      <rect x="273.33333333333326" y="192" width="228.55555555555557" height="8" fill="#00ADD8" rx="1" />
+      <rect x="501.8888888888888" y="192" width="83.1111111111111" height="8" fill="#f1e05a" rx="1" />
+      <rect x="584.9999999999999" y="192" width="83.1111111111111" height="8" fill="#e34c26" rx="1" />
+      <rect x="668.111111111111" y="192" width="20.777777777777775" height="8" fill="#000080" rx="1" />
+      <rect x="688.8888888888888" y="192" width="20.777777777777775" height="8" fill="#b07219" rx="1" />
+      <rect x="709.6666666666666" y="192" width="20.777777777777775" height="8" fill="#A97BFF" rx="1" />
+      <rect x="730.4444444444445" y="192" width="20.777777777777775" height="8" fill="#555555" rx="1" />
+      <rect x="751.2222222222223" y="192" width="20.777777777777775" height="8" fill="#178600" rx="1" />
+      <circle class="lang-dot" cx="40" cy="217" fill="#3178c6" />
       <text class="lang-label" x="50" y="220">
-        Go 31%
+        TypeScript 33%
       </text>
-      <circle class="lang-dot" cx="200" cy="217" fill="#3178c6" />
+      <circle class="lang-dot" cx="200" cy="217" fill="#00ADD8" />
       <text class="lang-label" x="210" y="220">
-        TypeScript 31%
+        Go 31%
       </text>
       <circle class="lang-dot" cx="360" cy="217" fill="#f1e05a" />
       <text class="lang-label" x="370" y="220">
@@ -116,21 +116,21 @@
       <text class="lang-label" x="690" y="220">
         Lua 3%
       </text>
-      <circle class="lang-dot" cx="40" cy="237" fill="#178600" />
+      <circle class="lang-dot" cx="40" cy="237" fill="#b07219" />
       <text class="lang-label" x="50" y="240">
-        C# 3%
-      </text>
-      <circle class="lang-dot" cx="200" cy="237" fill="#b07219" />
-      <text class="lang-label" x="210" y="240">
         Java 3%
       </text>
-      <circle class="lang-dot" cx="360" cy="237" fill="#A97BFF" />
-      <text class="lang-label" x="370" y="240">
+      <circle class="lang-dot" cx="200" cy="237" fill="#A97BFF" />
+      <text class="lang-label" x="210" y="240">
         Kotlin 3%
       </text>
-      <circle class="lang-dot" cx="520" cy="237" fill="#555555" />
-      <text class="lang-label" x="530" y="240">
+      <circle class="lang-dot" cx="360" cy="237" fill="#555555" />
+      <text class="lang-label" x="370" y="240">
         C 3%
+      </text>
+      <circle class="lang-dot" cx="520" cy="237" fill="#178600" />
+      <text class="lang-label" x="530" y="240">
+        C# 3%
       </text>
 
   <text class="subtitle" x="24" y="266" style="fill: #e6edf3;">Issues &amp; pull requests</text>
