@@ -80,18 +80,18 @@
   </text>
 
   <text class="stat-label" x="648" y="77" text-anchor="start">
-    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">64</tspan>
+    <tspan class="stat-value" style="font-size: 13px; font-weight:600;">57</tspan>
     <tspan class="stat-label"> commits this week</tspan>
   </text>
       <rect x="24" y="192" width="249.3333333333333" height="8" fill="#3178c6" rx="1" />
       <rect x="273.33333333333326" y="192" width="228.55555555555557" height="8" fill="#00ADD8" rx="1" />
-      <rect x="501.8888888888888" y="192" width="83.1111111111111" height="8" fill="#e34c26" rx="1" />
-      <rect x="584.9999999999999" y="192" width="83.1111111111111" height="8" fill="#f1e05a" rx="1" />
+      <rect x="501.8888888888888" y="192" width="83.1111111111111" height="8" fill="#f1e05a" rx="1" />
+      <rect x="584.9999999999999" y="192" width="83.1111111111111" height="8" fill="#e34c26" rx="1" />
       <rect x="668.111111111111" y="192" width="20.777777777777775" height="8" fill="#000080" rx="1" />
       <rect x="688.8888888888888" y="192" width="20.777777777777775" height="8" fill="#178600" rx="1" />
-      <rect x="709.6666666666666" y="192" width="20.777777777777775" height="8" fill="#A97BFF" rx="1" />
-      <rect x="730.4444444444445" y="192" width="20.777777777777775" height="8" fill="#555555" rx="1" />
-      <rect x="751.2222222222223" y="192" width="20.777777777777775" height="8" fill="#b07219" rx="1" />
+      <rect x="709.6666666666666" y="192" width="20.777777777777775" height="8" fill="#b07219" rx="1" />
+      <rect x="730.4444444444445" y="192" width="20.777777777777775" height="8" fill="#A97BFF" rx="1" />
+      <rect x="751.2222222222223" y="192" width="20.777777777777775" height="8" fill="#555555" rx="1" />
       <circle class="lang-dot" cx="40" cy="217" fill="#3178c6" />
       <text class="lang-label" x="50" y="220">
         TypeScript 33%
@@ -100,13 +100,13 @@
       <text class="lang-label" x="210" y="220">
         Go 31%
       </text>
-      <circle class="lang-dot" cx="360" cy="217" fill="#e34c26" />
+      <circle class="lang-dot" cx="360" cy="217" fill="#f1e05a" />
       <text class="lang-label" x="370" y="220">
-        HTML 11%
-      </text>
-      <circle class="lang-dot" cx="520" cy="217" fill="#f1e05a" />
-      <text class="lang-label" x="530" y="220">
         JavaScript 11%
+      </text>
+      <circle class="lang-dot" cx="520" cy="217" fill="#e34c26" />
+      <text class="lang-label" x="530" y="220">
+        HTML 11%
       </text>
       <circle class="lang-dot" cx="680" cy="217" fill="#000080" />
       <text class="lang-label" x="690" y="220">
@@ -116,17 +116,17 @@
       <text class="lang-label" x="50" y="240">
         C# 3%
       </text>
-      <circle class="lang-dot" cx="200" cy="237" fill="#A97BFF" />
+      <circle class="lang-dot" cx="200" cy="237" fill="#b07219" />
       <text class="lang-label" x="210" y="240">
+        Java 3%
+      </text>
+      <circle class="lang-dot" cx="360" cy="237" fill="#A97BFF" />
+      <text class="lang-label" x="370" y="240">
         Kotlin 3%
       </text>
-      <circle class="lang-dot" cx="360" cy="237" fill="#555555" />
-      <text class="lang-label" x="370" y="240">
-        C 3%
-      </text>
-      <circle class="lang-dot" cx="520" cy="237" fill="#b07219" />
+      <circle class="lang-dot" cx="520" cy="237" fill="#555555" />
       <text class="lang-label" x="530" y="240">
-        Java 3%
+        C 3%
       </text>
 
   <text class="subtitle" x="24" y="266" style="fill: #e6edf3;">Issues &amp; pull requests</text>
